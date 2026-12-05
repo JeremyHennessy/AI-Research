@@ -1,0 +1,23 @@
+# Pass 255 — Co-Designing Agents: full design/method review
+
+2026-12-04; research only. Input HEAD cd0f044985060e58c8d2242eb252516251fa281c; branch and PR70 matched, open draft unmerged. Read Pass2 (blob 8e4a90740047dc92d4c17eaa01d78fa6251292e5) and Pass254 (blob 086a8c085dde02c83897f71907e0a151567d0682). Before change: original baseline 18f37bebca2f650aff8ab844ddb1ab9c8896158b 278 ahead, 0 behind, 282 addition-only files; pass2 baseline 4aba733951be153f56508b718c8eb88c1f23c47c 270 ahead, 0 behind, 274 addition-only files. Screened all 282 PR patch blocks (2,298,239 characters, none absent) and 269 original catalog records against title, paper identifier and upstream key; only Pass254 matched. No duplicate full review found by this screen; semantic aliases remain possible.
+
+## Source and review boundary
+
+Albert Goldfain, Michael W. Kandefer, Stuart C. Shapiro and Josephine Anstey, University at Buffalo, Co-Designing Agents, AAAI CogRob 2006, WS-06-03, paper 012, proceedings pp77–82 per Pass254, [publisher PDF](https://cdn.aaai.org/Workshops/2006/WS-06-03/WS06-03-012.pdf). All six PDF pages (zero-based 0–5) visually inspected and 507 indexed lines available; no figures or result tables. Copyright AAAI 2006, all rights reserved; publicly readable, not a redistribution license. Row 1476 Goldfain2003 already E1; this is a new full design/method review, not a new bibliography disposition. No numbered award in the manuscript; seminar and research-group acknowledgments only. NASA rover discussion is an analogy, not a funding acknowledgment or evidence of self-redesign.
+
+| PDF pages (one-based) | Reported mechanism or boundary |
+|---|---|
+| 1–2 | Fevahr Cassie example combines human-taught sequences using existing motion primitives; virtual drama uses authored scene policies. The robot navigation example belongs to Lauria et al., not a new CDA experiment. |
+| 3–4 | Proposed pre-task, runtime and retrospective reporting; autonomous design of other CDAs explicitly an ideal scenario. Debrief replay and TRIPS are cited prior systems, not tested CDA modules. |
+| 5–6 | Candidate SNePS components support inference, episodic traces and contradiction reporting; a designer can retract beliefs. Actor implementation reportedly requests more dialogue when its repertoire is exhausted (Nayak 2005, technical note 38); full inter-revision automation is conjectural. |
+
+## Ora prior-art boundary
+
+The useful distinction is between changing data within a fixed interpreter and changing the interpreter's available operations. A stored sequence can be a new executable routine without any new primitive, and an inferred proposition need not be a new learning algorithm. In a causal assessment, externally supplied action sequences must be distinguished from autonomous selection, composition, discovery and heritable structural change. An agent's request for assistance is evidence of a particular failure-detection condition, not necessarily a generalized representation of its own limitations. A log of earlier versions only provides information; it does not prove the system can use that information to construct a fitter successor. A human-assisted improvement is a legitimate engineering result but cannot be counted as autonomous adaptation. For resource-limited agents, a benefit must be measured against the costs of the additional information and control mechanisms, not just task success. These are evaluation boundaries, not candidate specifications or authorization.
+
+This paper contains illustrative transcripts and architectural requirements, but no controlled comparison, trial denominator, measured overhead, raw execution data or autonomous cumulative redesign result. E2 denotes complete critical reading of the accessible primary design paper, not experimental validation or reproduction. Referenced technical note 38 and underlying robot experiments require their own review before crediting mechanisms beyond this report.
+
+## Counts and frontier
+
+One E2 review added, zero new E1 bibliography rows, aliases, E0 dispositions, funding links or E3 reproductions. Six of six screenshots succeeded. Separate lawful search for Learning routines returned secondary abstract metadata and DBLP only, no acquired full primary text; existing access gap remains. Cumulative 1484/2983 (1198 primary-identified, 93 aliases, 193 E0, 1499 untouched), 82 E2, 0 E3; initial architecture dispositions 84/84; DARPA 16/17 partially sampled, 0/17 fully audited. Next physical row 1486; resume consecutive acquisition before further GLAIR follow-ups. No Ora execution, runtime, STOP/PARKED, grants, qualification, production, spending, outreach or merge.
